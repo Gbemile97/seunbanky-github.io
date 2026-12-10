@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seun Adegbemile | YouTube Channel Manager</title>
+<meta name="description" content="YouTube channel manager: uploads, scheduling, packaging and Shorts for 9 channels with 26K+ subscribers. Shorts I've published have passed 1M views.">
+<meta property="og:title" content="Seun Adegbemile | YouTube Channel Manager">
+<meta property="og:description" content="I run the operations side of YouTube channels so creators can focus on creating.">
+<meta property="og:image" content="https://i.ytimg.com/vi/jHkJ4NHNZr4/hqdefault.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0f0f0f;--card:#1a1a1a;--card2:#222;--line:#2c2c2c;--text:#f1f1f1;--muted:#aaa;--red:#ff0033;--red2:#ff4d6a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Poppins,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  header{background:radial-gradient(1200px 500px at 80% -10%,rgba(255,0,51,.28),transparent 60%),radial-gradient(800px 400px at 0% 0%,rgba(255,255,255,.05),transparent 60%);padding:70px 0 56px;border-bottom:1px solid var(--line)}
+  .tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,0,51,.12);color:var(--red2);border:1px solid rgba(255,0,51,.35);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red)}
+  h1{font-size:clamp(34px,5.5vw,60px);line-height:1.08;font-weight:800;margin:18px 0 14px;letter-spacing:-1px}
+  h1 span{color:var(--red)}
+  .lead{font-size:18px;color:#cfcfcf;max-width:640px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{padding:13px 22px;border-radius:12px;font-weight:600;font-size:15px;transition:.2s}
+  .btn.p{background:var(--red);color:#fff}.btn.p:hover{background:#e0002d}
+  .btn.g{border:1px solid #3a3a3a}.btn.g:hover{border-color:#777}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .stat b{display:block;font-size:30px;font-weight:800}
+  .stat small{color:var(--muted);font-size:13px}
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:30px;font-weight:700;margin-bottom:6px}
+  .sub{color:var(--muted);margin-bottom:30px}
+  .channels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .ch{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;transition:.2s}
+  .ch:hover{border-color:var(--red);transform:translateY(-2px)}
+  .ch img{width:58px;height:58px;border-radius:50%;flex:none;background:#333}
+  .ch h3{font-size:16px;font-weight:600}
+  .ch .s{color:var(--muted);font-size:13px}
+  .role{display:inline-block;margin-top:4px;font-size:11px;font-weight:600;padding:2px 9px;border-radius:999px;background:#2a2a2a;color:#ddd}
+  .role.own{background:rgba(255,0,51,.15);color:var(--red2)}
+  .shorts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .short{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:9/16;background:#222;border:1px solid var(--line)}
+  .short img{width:100%;height:100%;object-fit:cover;transition:.3s}
+  .short:hover img{transform:scale(1.04)}
+  .short .ov{position:absolute;inset:auto 0 0 0;padding:14px;background:linear-gradient(transparent,rgba(0,0,0,.92))}
+  .short .v{font-size:24px;font-weight:800}
+  .short .c{font-size:12px;color:#ccc}
+  .play{position:absolute;top:12px;left:12px;background:var(--red);font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
+  .long{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+  .lv{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}
+  .lv:hover{border-color:#555}
+  .lv img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+  .lv div{padding:12px 14px;font-size:13px;color:#ccc}
+  .lv b{display:block;color:#fff;font-size:14px;margin-bottom:2px}
+  .grid2{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .do{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .do .i{font-size:26px}
+  .do h3{font-size:17px;margin:8px 0 6px}
+  .do p{color:var(--muted);font-size:14px}
+  .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .tools span{background:var(--card2);border:1px solid var(--line);padding:8px 14px;border-radius:10px;font-size:14px}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .rv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px}
+  .stars{color:#ffc83d;letter-spacing:2px}
+  .rv p{font-size:15px;color:#ddd;flex:1}
+  .who{display:flex;align-items:center;gap:10px;font-size:14px}
+  .who img{width:38px;height:38px;border-radius:50%}
+  .who small{display:block;color:var(--muted);font-size:12px}
+  .proof{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .final{text-align:center;padding:80px 0;border-bottom:0}
+  .final h2{font-size:38px}
+  .final .cta{justify-content:center}
+  footer{color:#666;text-align:center;padding:26px 0;font-size:13px}
+  @media(max-width:900px){.channels,.grid2,.reviews,.long{grid-template-columns:1fr 1fr}.shorts{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.channels,.grid2,.reviews,.long{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="tag"><span class="dot"></span>Available for new channels</span>
+    <h1>I run your channel.<br><span>You make the videos.</span></h1>
+    <p class="lead">Hi, I'm Seun, a YouTube channel manager. For up to 4 years I've handled the operations side for creators and brands: uploads, scheduling, titles, thumbnails, hashtags, end screens and Shorts. Every video goes out on time and properly packaged.</p>
+    <div class="cta">
+      <a class="btn p" href="mailto:adegbemileoluwaseun@gmail.com?subject=YouTube%20channel%20management">Work with me</a>
+      <a class="btn g" href="#reviews">See client reviews</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>9</b><small>channels managed</small></div>
+      <div class="stat"><b>26K+</b><small>combined subscribers</small></div>
+      <div class="stat"><b>1M+</b><small>views on Shorts I published</small></div>
+      <div class="stat"><b>4 yrs</b><small>on the longest-running channel</small></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Channels I've worked on</h2>
+    <p class="sub">Click any channel to see it live on YouTube.</p>
+    <div class="channels">
+      <a class="ch" href="https://www.youtube.com/@afroplug" target="_blank" rel="noopener"><img src="https://yt3.googleusercontent.com/kLUCg6OwB5HRuuwztu7Yd1DDK2ZSXFeSG73kYo4uWr2klm5lAt2JJSEiJuHwuCg659Rjz-F8lw=s176-c-k-c0x00ffffff-no-rj" alt="Afroplug"><div><h3>Afroplug</h3><div class="s">17.3K subscribers · Music</div><span class="role">Content manager</span></div></a>
+      <a class="ch" href="https://www.youtube.com/@InternationalDentistCentral" target="_blank" rel="noopener"><img src="https://yt3.googleusercontent.com/ytc/AIdro_nXW8gP8CohYgooCEDZOh7qFJs2igNP3EcuxQ2EXr-qsw=s176-c-k-c0x00ffffff-no-rj" alt="International Dentist Central"><div><h3>International Dentist Central</h3><div class="s">5.43K subscribers · Education</div><span class="role">Channel manager</span></div></a>
+      <a class="ch" href="https://www.youtube.com/@MatchdayManiaa" target="_blank" rel="noopener"><img src="https://yt3.googleusercontent.com/kAptp48nZBNcd_LR05OGsHllzWdFTQCAQwPaZY2TH42vvZHvu9U5LN87I7eqy3Uvx_Y2GmHM=s176-c-k-c0x00ffffff-no-rj" alt="Matchday Mania"><div><h3>Matchday Mania</h3><div class="s">1.27K subscribers · Gaming</div><span class="role own">My own channel: I do everything</span></div></a>
+      <a class="ch" href="https://www.youtube.com/@DeshenWord" target="_blank" rel="noopener"><img src="https://yt3.googleusercontent.com/MM5Eptc89bWxPTq59VGKOK1rj1PoKyPp4JlKHGIHrOAYDcV5vrKr5mqdlgjGvesnByxzIsSg=s176-c-k-c0x00ffffff-no-rj" alt="Deshen"><div><h3>Deshen</h3><div class="s">866 subscribers · Faith</div><span class="role">Content manager</span></div></a>
+      <a class="ch" href="https://www.youtube.com/@HearGodClearly" target="_blank" rel="noopener"><img src="https://yt3.googleusercontent.com/7BQ3L6KUov_FFAcH0kjD-xiMusoWAErCDXI5Gkc-v4ajpLkxRsBarWg77a9n5CE5HbyC9kI=s176-c-k-c0x00ffffff-no-rj" alt="Hear God Clearly And Obey"><div><h3>Hear God Clearly And Obey</h3><div class="s">698 subscribers · Faith</div><span class="role">Channel manager</span></div></a>
+      <a class="ch" href="https://www.youtube.com/@SelfMasteryMedia" target="_blank" rel="noopener"><img src="https://yt3.googleusercontent.com/EkxfpcxEWiZ0B0J7aToGsYtTxPI6UMGDsCcQuC_XqY5humY_GIy_qurOzdnaM7fjdopOof12=s176-c-k-c0x00ffffff-no-rj" alt="Self Mastery Media"><div><h3>Self Mastery Media</h3><div class="s">608 subscribers · Self-development</div><span class="role">Channel manager</span></div></a>
+      <a class="ch" href="https://www.youtube.com/@RistrettoApps" target="_blank" rel="noopener"><img src="https://yt3.googleusercontent.com/ytc/AIdro_ncY3TSdRvTz9TLYUorAQ0HVb8eVVl6sETmLNfzKpjfTQ=s176-c-k-c0x00ffffff-no-rj" alt="Ristretto Apps"><div><h3>Ristretto Apps</h3><div class="s">263 subscribers · Software tutorials</div><span class="role">Channel manager</span></div></a>
+      <a class="ch" href="https://www.youtube.com/@owwlish" target="_blank" rel="noopener"><img src="https://yt3.googleusercontent.com/Bg9CFbsxtXX7kOWqwlCheeEdZpqQHhxzjx29O3J9dRKQv-bXomF9c4Q30AemCB7dWtx3qvUN4Q=s176-c-k-c0x00ffffff-no-rj" alt="Owwlish"><div><h3>Owwlish</h3><div class="s">116 subscribers · SaaS tutorials</div><span class="role">Channel manager</span></div></a>
+      <a class="ch" href="https://www.youtube.com/@intdentistcentral" target="_blank" rel="noopener"><img src="https://yt3.googleusercontent.com/ytc/AIdro_knNrllAI4Lp3aK9iKciGBSoGxy7aYZQwQSntjODmmz=s176-c-k-c0x00ffffff-no-rj" alt="IDC Client Sessions"><div><h3>IDC Client Sessions</h3><div class="s">87 subscribers · Education</div><span class="role">Channel manager</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Shorts I've published 🔥</h2>
+    <p class="sub">I handled the upload, title, hashtags and timing for each of these.</p>
+    <div class="shorts">
+      <a class="short" href="https://www.youtube.com/shorts/jHkJ4NHNZr4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/jHkJ4NHNZr4/hq720.jpg" alt="Afroplug Short" loading="lazy"><span class="play">▶ SHORT</span><div class="ov"><div class="v">349K views</div><div class="c">Afroplug</div></div></a>
+      <a class="short" href="https://www.youtube.com/shorts/xPifkbowjjQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xPifkbowjjQ/hq720.jpg" alt="Afroplug Short" loading="lazy"><span class="play">▶ SHORT</span><div class="ov"><div class="v">316K views</div><div class="c">Afroplug</div></div></a>
+      <a class="short" href="https://www.youtube.com/shorts/FKRmj9quMQM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/FKRmj9quMQM/hq720.jpg" alt="Afroplug Short" loading="lazy"><span class="play">▶ SHORT</span><div class="ov"><div class="v">214K views</div><div class="c">Afroplug</div></div></a>
+      <a class="short" href="https://www.youtube.com/shorts/BMizo8Tv_AY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/BMizo8Tv_AY/hq720.jpg" alt="Afroplug Short" loading="lazy"><span class="play">▶ SHORT</span><div class="ov"><div class="v">135K views</div><div class="c">Afroplug</div></div></a>
+    </div>
+    <div class="long">
+      <a class="lv" href="https://www.youtube.com/watch?v=YBTiG9FunkQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/YBTiG9FunkQ/hqdefault.jpg" alt="" loading="lazy"><div><b>International Dentist Central</b>Long-form: title, chapters, thumbnail and end screens</div></a>
+      <a class="lv" href="https://www.youtube.com/watch?v=IxuCV0-ldcg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/IxuCV0-ldcg/hqdefault.jpg" alt="" loading="lazy"><div><b>Owwlish</b>SaaS tutorial: SEO packaging and playlists</div></a>
+      <a class="lv" href="https://www.youtube.com/shorts/S5QDd1e67eE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/S5QDd1e67eE/hqdefault.jpg" alt="" loading="lazy"><div><b>Matchday Mania (my channel)</b>Recorded, edited, packaged and posted by me</div></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What I take off your plate</h2>
+    <p class="sub">Everything between "the edit is done" and "the video is live and working".</p>
+    <div class="grid2">
+      <div class="do"><div class="i">📅</div><h3>Scheduling & batch uploads</h3><p>Long-form and Shorts uploaded in batches and released on a consistent calendar, so nothing goes out late.</p></div>
+      <div class="do"><div class="i">🎯</div><h3>Packaging</h3><p>Titles, descriptions, tags, hashtags and chapters, plus thumbnails designed in Canva or coordinated with your designer.</p></div>
+      <div class="do"><div class="i">🔁</div><h3>End screens, cards & playlists</h3><p>Every video points viewers to the next one, so they stay on your channel longer.</p></div>
+      <div class="do"><div class="i">✂️</div><h3>Shorts</h3><p>Vertical 9:16 Shorts cut from long-form or recorded on their own, with basic edits in Descript and CapCut.</p></div>
+      <div class="do"><div class="i">🤝</div><h3>Team coordination</h3><p>I keep editors and designers on deadline and make sure files and assets show up when they should.</p></div>
+      <div class="do"><div class="i">📊</div><h3>Analytics check-ins</h3><p>I watch CTR, retention and views to see what's working, then suggest what to try next.</p></div>
+    </div>
+    <div class="tools">
+      <span>YouTube Studio</span><span>Canva</span><span>Descript</span><span>CapCut</span><span>Notion</span><span>ClickUp</span><span>Asana</span><span>Google Drive</span><span>Slack</span><span>ChatGPT / Claude</span>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>What clients say</h2>
+    <p class="sub">Verified reviews from channels I manage, posted on YT Jobs.</p>
+    <div class="reviews">
+      <div class="rv"><div class="stars">★★★★★</div><p>"Seun ran our channel smoothly from start to finish. Everything from uploads and scheduling to thumbnails was done on time and done well. He's reliable and great to work with."</p><div class="who"><img src="https://yt3.googleusercontent.com/ytc/AIdro_nXW8gP8CohYgooCEDZOh7qFJs2igNP3EcuxQ2EXr-qsw=s88-c-k-c0x00ffffff-no-rj" alt=""><div>International Dentist Central<small>5.43K subscribers</small></div></div></div>
+      <div class="rv"><div class="stars">★★★★★</div><p>"Seun has managed our YouTube channel for a few years now, and he's still one of the most reliable people we work with. He handles uploads, thumbnails, scheduling and end screens without needing reminders. You can trust him to run things."</p><div class="who"><img src="https://yt3.googleusercontent.com/ytc/AIdro_ncY3TSdRvTz9TLYUorAQ0HVb8eVVl6sETmLNfzKpjfTQ=s88-c-k-c0x00ffffff-no-rj" alt=""><div>Ristretto Apps<small>263 subscribers</small></div></div></div>
+      <div class="rv"><div class="stars">★★★★★</div><p>"Seun handled uploads for our channel, both Shorts and long-form, plus end screens and the posting schedule. He was consistent and paid attention to detail, and he never missed a deadline. Great to have on the team."</p><div class="who"><img src="https://yt3.googleusercontent.com/MM5Eptc89bWxPTq59VGKOK1rj1PoKyPp4JlKHGIHrOAYDcV5vrKr5mqdlgjGvesnByxzIsSg=s88-c-k-c0x00ffffff-no-rj" alt=""><div>Deshen<small>866 subscribers</small></div></div></div>
+    </div>
+    <div class="proof">
+      <a class="btn g" href="https://ytjobs.co/talent/profile/684992" target="_blank" rel="noopener">View my YT Jobs profile →</a>
+      <a class="btn g" href="https://www.upwork.com/freelancers/~01a3d34e1a86fdf9d3" target="_blank" rel="noopener">More client reviews on Upwork (Top Rated Plus) →</a>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Need your channel handled?</h2>
+    <p class="sub">Send me your channel link and tell me what's slowing you down. I'll reply within 24 hours.</p>
+    <div class="cta">
+      <a class="btn p" href="mailto:adegbemileoluwaseun@gmail.com?subject=YouTube%20channel%20management">Email me</a>
+      <a class="btn g" href="https://www.linkedin.com/in/adegbemile-oluwaseun-3a325992" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn g" href="https://t.me/bankyxyz" target="_blank" rel="noopener">Telegram</a>
+      <a class="btn g" href="./">Main portfolio</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Oluwaseun Adegbemile · YouTube Channel Manager</footer>
+</body>
+</html>
