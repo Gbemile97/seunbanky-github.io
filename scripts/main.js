@@ -145,7 +145,7 @@ const app = Vue.createApp({
         }, {
           date: '2019',
           companyName: { en: 'Olusola Adegbemile and Associates(Law Firm)', ar: '' },
-          jobTitle: { en: 'Junior IT Support Data officer', ar: '' },
+          jobTitle: { en: 'Information Technology Officer', ar: '' },
           desc: {
             en: 'I was responsible for installing and configuring computer hardware, software, systems, networks, printers and scanners and monitoring/maintaining computer systems and networks.',
             ar: ''
@@ -153,7 +153,7 @@ const app = Vue.createApp({
         }, {
           date: '2022',
           companyName: { en: 'Tek Experts', ar: '' },
-          jobTitle: { en: 'Technical Support Engineer', ar: '' },
+          jobTitle: { en: 'Technical Support Advocate', ar: '' },
           desc: {
             en: 'I was responsible for diagnosing and troubleshooting technical issues related to hardware, software, and networking/Provide technical support to clients (Microsofts’ end-users) remotely (M365 and Windows).',
             ar: ''
